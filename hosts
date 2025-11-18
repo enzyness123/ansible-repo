@@ -1,0 +1,4 @@
+[webservers]
+172.17.0.1 ansible_ssh_user=vboxuser ansible_ssh_pass=password
+
+
